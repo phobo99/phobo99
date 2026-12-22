@@ -34,10 +34,18 @@ Most of my day-to-day work lives in private repositories. The projects below are
 
 | Area | Tools |
 | --- | --- |
-| Web | React, Next.js, TypeScript, JavaScript, HTML, CSS |
-| Mobile | React Native, Expo |
-| Styling and design | Tailwind CSS, Sass, Figma |
-| Tooling | Git, GitHub, Node.js, Docker |
+| Languages | TypeScript, JavaScript, HTML, CSS |
+| Web | React, Next.js, Vite, Vite+, TanStack Query, TanStack Router, TanStack Table, TanStack Virtual |
+| Mobile | React Native, Expo Router, EAS Build and Update, Reanimated, Gesture Handler, MMKV |
+| State and data | Zustand, Zod, React Hook Form, Connect RPC, WebSocket |
+| UI and styling | Tailwind CSS, shadcn/ui, Radix UI, Uniwind, Sass, Storybook, Figma |
+| Charts | Lightweight Charts, ECharts, D3, Recharts |
+| Testing and quality | Vitest, Jest, Testing Library, Playwright, ESLint, Oxlint, Prettier, Sentry |
+| Runtimes and packages | mise, Node.js, Bun, pnpm, Yarn |
+| Native builds | Xcode, Android Studio, CocoaPods, Watchman, EAS CLI, Expo Orbit |
+| Workflow | Git, GitHub CLI, Husky, commitlint, gitleaks, direnv, Docker, Colima, Proxyman, ngrok |
+| Terminal and editors | Ghostty, zsh, Starship, VS Code, Cursor |
+| Coding agents | Claude Code, Codex, OpenCode |
 
 ## Currently
 

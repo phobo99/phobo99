@@ -5,7 +5,7 @@
 
 ## About
 
-I'm Pho, a frontend engineer working across web and mobile: React and Next.js in the browser, React Native and Expo on phones, TypeScript in both.
+I'm Pho, a frontend-focused engineer working across web, mobile and desktop: React and Next.js in the browser, React Native and Expo on phones, Electron on the desktop, TypeScript throughout. When a product needs it, I also work on the backend in Node.js, Java and Python.
 
 The work I enjoy most:
 
@@ -23,6 +23,7 @@ Most of my day-to-day work lives in private repositories. The projects below are
 | [skills](https://github.com/phobo99/skills) | Agent Skills that keep coding agents (Claude Code, Codex, Cursor) inside my guardrails: a shipping workflow, reuse audits and `AGENTS.md` authoring. | Markdown, Shell |
 | [dotfiles](https://github.com/phobo99/dotfiles) | Reproducible macOS setup for React Native, Expo and Next.js work, with drift and secret checks built in. | Shell, Homebrew, GNU Stow, mise |
 | [PROMPTHEUS](https://github.com/phobo99/prometheus-red-team-bot) | Command-line red-team testing for LLM apps. As a contributor I worked on the guard proxy, adaptive multi-turn attacks, SARIF reporting and fail-closed judging. | Python |
+| [NativeGuard](https://github.com/dungsnowaxe/nativeguard) | Evidence layer for Expo and React Native dependency decisions: it reads a project and recommends whether to pin, bump, leave or exclude a package. As a contributor I worked on dependency graph risk modelling, local policy enforcement and the GitHub Action that reviews dependency PRs. | TypeScript |
 
 <a href="https://github.com/phobo99/smartwatch-playground">
   <img src="https://raw.githubusercontent.com/phobo99/smartwatch-playground/main/docs/screens/claude-monitor.png" width="100%" alt="Six screens of the Claude Monitor watch app from smartwatch-playground: usage rings, active sessions, a five-hour usage chart, today's totals and per-project activity.">
@@ -38,18 +39,26 @@ Most of my day-to-day work lives in private repositories. The projects below are
 | Web | React, Next.js, Vite, Vite+, TanStack Query, Router, Start, Table and Virtual |
 | Mobile | React Native, Expo Router, EAS Update, Reanimated, Gesture Handler, Skia, MMKV, Firebase |
 | Desktop | Electron |
-| Backend | Node.js, Java, Spring Boot |
+| Backend | Node.js, Java, Spring Boot, Python, FastAPI, Typer |
 | State and data | Zustand, Valtio, Zod, React Hook Form, Axios, Connect RPC, WebSocket |
 | UI and styling | Tailwind CSS, shadcn/ui, Radix UI, Ant Design, Uniwind, Unistyles, styled-components, Sass, Storybook, Figma |
+| Testing and quality | Vitest, Jest, Testing Library, Playwright, MSW, pytest, ESLint, Oxlint, Prettier, Ruff, mypy, Sentry |
+
+<details>
+<summary>More: charts, Web3, build and release tooling, workflow</summary>
+
+| Area | Tools |
+| --- | --- |
 | Charts | Lightweight Charts, ECharts, D3, Recharts |
 | Web3 | Solana web3.js, wagmi, viem, ethers, WalletConnect, Reown AppKit, Sui |
-| Testing and quality | Vitest, Jest, Testing Library, Playwright, MSW, ESLint, Oxlint, Prettier, Sentry |
 | Runtimes and packages | mise, Node.js, Bun, pnpm, Yarn, Turborepo, Changesets |
 | Native builds | Xcode, Android Studio, CocoaPods, Watchman, EAS CLI, Expo Orbit |
 | CI/CD and cloud | GitHub Actions, EAS Build, Vercel, Cloudflare |
 | Workflow | Git, GitHub CLI, Husky, commitlint, gitleaks, direnv, Docker, Colima, Proxyman, ngrok |
 | Terminal and editors | Ghostty, zsh, Starship, VS Code, Cursor |
 | Coding agents | Claude Code, Codex, OpenCode |
+
+</details>
 
 ## Currently
 

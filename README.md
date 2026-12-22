@@ -1,124 +1,50 @@
-<!-- HERO -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Luu Dang Pho. Frontend engineer for web and mobile: React, Next.js, React Native, Expo, TypeScript.">
+</picture>
 
-<h1 align="center">Pho</h1>
-<h3 align="center">Frontend Engineer • React / Next.js • React Native Developer</h3>
+## About
 
-<p align="center">
-Building modern web interfaces and cross-platform mobile apps.
-</p>
+I'm Pho, a frontend engineer working across web and mobile: React and Next.js in the browser, React Native and Expo on phones, TypeScript in both.
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Frontend+Engineer;React+%7C+Next.js+Developer;React+Native+Developer;Expo+Mobile+Apps;UI+Systems+Builder;Performance+Focused+Engineer" />
-</p>
+The work I enjoy most:
 
----
+- **Interfaces that stay fast** as the data and the feature list grow.
+- **Component systems** a team can reuse instead of rebuilding.
+- **Developer tooling** that takes repeated work off people's hands, lately with coding agents.
 
-# 🧠 About Me
+Most of my day-to-day work lives in private repositories. The projects below are what I build in the open.
 
-Frontend engineer focused on building **high-quality user interfaces** across **web and mobile**.
+## Open source
 
-I enjoy working on:
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [smartwatch-playground](https://github.com/phobo99/smartwatch-playground) | Two watch faces and eleven mini apps for Zepp OS on the Amazfit Bip 6: a Pomodoro timer, a Vietnamese lunar calendar, spaced-repetition vocabulary, a GitHub PR radar and more. | JavaScript, Zepp OS |
+| [skills](https://github.com/phobo99/skills) | Agent Skills that keep coding agents (Claude Code, Codex, Cursor) inside my guardrails: a shipping workflow, reuse audits and `AGENTS.md` authoring. | Markdown, Shell |
+| [dotfiles](https://github.com/phobo99/dotfiles) | Reproducible macOS setup for React Native, Expo and Next.js work, with drift and secret checks built in. | Shell, Homebrew, GNU Stow, mise |
+| [PROMPTHEUS](https://github.com/phobo99/prometheus-red-team-bot) | Command-line red-team testing for LLM apps. As a contributor I worked on the guard proxy, adaptive multi-turn attacks, SARIF reporting and fail-closed judging. | Python |
 
-* ⚡ Modern frontend architectures
-* 📱 Cross-platform mobile apps
-* 🎨 UI systems and component libraries
-* 🚀 High-performance web experiences
+<a href="https://github.com/phobo99/smartwatch-playground">
+  <img src="https://raw.githubusercontent.com/phobo99/smartwatch-playground/main/docs/screens/aurora-face.png" width="100%" alt="Six variants of the Aurora watch face from smartwatch-playground, showing time, lunar date, steps and health complications.">
+</a>
 
-Tech I enjoy using the most:
+<sub>Aurora watch face from smartwatch-playground, rendered from the app's own drawing code.</sub>
 
-**React • Next.js • React Native • Expo**
+## Toolbox
 
----
+| Area | Tools |
+| --- | --- |
+| Web | React, Next.js, TypeScript, JavaScript, HTML, CSS |
+| Mobile | React Native, Expo |
+| Styling and design | Tailwind CSS, Sass, Figma |
+| Tooling | Git, GitHub, Node.js, Docker |
 
-# 🛠 Tech Stack
+## Currently
 
-### Web Frontend
+- Tuning Next.js performance.
+- Shipping React Native apps with Expo.
+- Folding coding agents into everyday frontend work.
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css" />
-</p>
+## Contact
 
-### Mobile
-
-<p>
-<img src="https://skillicons.dev/icons?i=react" />
-<img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react"/>
-<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo"/>
-</p>
-
-### Styling & UI
-
-<p>
-<img src="https://skillicons.dev/icons?i=tailwind,sass,figma" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,nodejs,vscode" />
-</p>
-
----
-
-# 🚀 Featured Projects
-
-| Project          | Description                        |
-| ---------------- | ---------------------------------- |
-| React UI System  | Reusable frontend component system |
-| NextJS App       | High performance web application   |
-| React Native App | Cross-platform mobile application  |
-| Dev Tool         | Small utilities for developers     |
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=phobo99&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=phobo99&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=phobo99&theme=tokyo-night&hide_border=true"/>
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"/>
-</p>
-
----
-
-# 🧩 Current Focus
-
-* ⚡ Next.js performance optimization
-* 📱 React Native apps with Expo
-* 🧠 Exploring AI-powered UI tools
-
----
-
-# 💡 Engineering Philosophy
-
-> Great interfaces feel simple.
-> But behind them is serious engineering.
-
----
-
-# 📫 Connect
-
-GitHub
-https://github.com/phobo99
-
----
-
-⭐ Thanks for visiting my profile.
+[LinkedIn](https://www.linkedin.com/in/luudangpho/)

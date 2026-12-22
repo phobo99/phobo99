@@ -19,16 +19,16 @@ Most of my day-to-day work lives in private repositories. The projects below are
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [smartwatch-playground](https://github.com/phobo99/smartwatch-playground) | Two watch faces and eleven mini apps for Zepp OS on the Amazfit Bip 6: a Pomodoro timer, a Vietnamese lunar calendar, spaced-repetition vocabulary, a GitHub PR radar and more. | JavaScript, Zepp OS |
+| [smartwatch-playground](https://github.com/phobo99/smartwatch-playground) | Two watch faces and eleven mini apps for Zepp OS on the Amazfit Bip 6: a Pomodoro timer, a Vietnamese lunar calendar, a GitHub PR radar, a Claude Code usage monitor and more. | JavaScript, Zepp OS |
 | [skills](https://github.com/phobo99/skills) | Agent Skills that keep coding agents (Claude Code, Codex, Cursor) inside my guardrails: a shipping workflow, reuse audits and `AGENTS.md` authoring. | Markdown, Shell |
 | [dotfiles](https://github.com/phobo99/dotfiles) | Reproducible macOS setup for React Native, Expo and Next.js work, with drift and secret checks built in. | Shell, Homebrew, GNU Stow, mise |
 | [PROMPTHEUS](https://github.com/phobo99/prometheus-red-team-bot) | Command-line red-team testing for LLM apps. As a contributor I worked on the guard proxy, adaptive multi-turn attacks, SARIF reporting and fail-closed judging. | Python |
 
 <a href="https://github.com/phobo99/smartwatch-playground">
-  <img src="https://raw.githubusercontent.com/phobo99/smartwatch-playground/main/docs/screens/aurora-face.png" width="100%" alt="Six variants of the Aurora watch face from smartwatch-playground, showing time, lunar date, steps and health complications.">
+  <img src="https://raw.githubusercontent.com/phobo99/smartwatch-playground/main/docs/screens/claude-monitor.png" width="100%" alt="Six screens of the Claude Monitor watch app from smartwatch-playground: usage rings, active sessions, a five-hour usage chart, today's totals and per-project activity.">
 </a>
 
-<sub>Aurora watch face from smartwatch-playground, rendered from the app's own drawing code.</sub>
+<sub>Claude Monitor from smartwatch-playground: Claude Code usage and session status on the wrist. Rendered from the app's own drawing code with sample data.</sub>
 
 ## Toolbox
 

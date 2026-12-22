@@ -34,7 +34,7 @@ Most of my day-to-day work lives in private repositories. The projects below are
 
 | Area | Tools |
 | --- | --- |
-| Languages | TypeScript, JavaScript, Java, HTML, CSS |
+| Languages | TypeScript, JavaScript, Python, Java, Bash, HTML, CSS |
 | Web | React, Next.js, Vite, Vite+, TanStack Query, Router, Start, Table and Virtual |
 | Mobile | React Native, Expo Router, EAS Update, Reanimated, Gesture Handler, Skia, MMKV, Firebase |
 | Desktop | Electron |

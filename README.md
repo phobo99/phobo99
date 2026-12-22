@@ -35,15 +35,16 @@ Most of my day-to-day work lives in private repositories. The projects below are
 | Area | Tools |
 | --- | --- |
 | Languages | TypeScript, JavaScript, Java, HTML, CSS |
-| Web | React, Next.js, Vite, Vite+, TanStack Query, TanStack Router, TanStack Table, TanStack Virtual |
-| Mobile | React Native, Expo Router, EAS Update, Reanimated, Gesture Handler, MMKV |
+| Web | React, Next.js, Vite, Vite+, TanStack Query, Router, Start, Table and Virtual |
+| Mobile | React Native, Expo Router, EAS Update, Reanimated, Gesture Handler, Skia, MMKV, Firebase |
 | Desktop | Electron |
 | Backend | Node.js, Java, Spring Boot |
-| State and data | Zustand, Zod, React Hook Form, Connect RPC, WebSocket |
-| UI and styling | Tailwind CSS, shadcn/ui, Radix UI, Uniwind, Sass, Storybook, Figma |
+| State and data | Zustand, Valtio, Zod, React Hook Form, Axios, Connect RPC, WebSocket |
+| UI and styling | Tailwind CSS, shadcn/ui, Radix UI, Ant Design, Uniwind, Unistyles, styled-components, Sass, Storybook, Figma |
 | Charts | Lightweight Charts, ECharts, D3, Recharts |
-| Testing and quality | Vitest, Jest, Testing Library, Playwright, ESLint, Oxlint, Prettier, Sentry |
-| Runtimes and packages | mise, Node.js, Bun, pnpm, Yarn |
+| Web3 | Solana web3.js, wagmi, viem, ethers, WalletConnect, Reown AppKit, Sui |
+| Testing and quality | Vitest, Jest, Testing Library, Playwright, MSW, ESLint, Oxlint, Prettier, Sentry |
+| Runtimes and packages | mise, Node.js, Bun, pnpm, Yarn, Turborepo, Changesets |
 | Native builds | Xcode, Android Studio, CocoaPods, Watchman, EAS CLI, Expo Orbit |
 | CI/CD and cloud | GitHub Actions, EAS Build, Vercel, Cloudflare |
 | Workflow | Git, GitHub CLI, Husky, commitlint, gitleaks, direnv, Docker, Colima, Proxyman, ngrok |
